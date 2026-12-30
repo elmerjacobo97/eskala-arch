@@ -94,15 +94,16 @@ case "$AGENT" in
 
   codex)
     OUT="$TARGET/AGENTS.md"
-    BLOCK_START="<!-- spec-flow-skills:start -->"
-    BLOCK_END="<!-- spec-flow-skills:end -->"
+    # Own markers: sharing them with eskala-spec made each installer replace the other's block.
+    BLOCK_START="<!-- eskala-arch:start -->"
+    BLOCK_END="<!-- eskala-arch:end -->"
 
     tmp_block="$(mktemp)"
     {
       echo "$BLOCK_START"
-      echo "## Skills (spec-flow-skills)"
+      echo "## Skills (Eskala Arch)"
       echo
-      echo "Installed from https://github.com/elmerjacobo97/tech-architecture-skills. Each entry is a workflow you can invoke by reading the linked file and following its steps."
+      echo "Installed from https://github.com/elmerjacobo97/eskala-arch. Each entry is a workflow you can invoke by reading the linked file and following its steps."
       echo
       skill_dirs | while IFS= read -r src; do
         name="$(basename "$src")"
