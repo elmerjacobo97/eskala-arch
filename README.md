@@ -1,21 +1,21 @@
 [English](README.md) · [Español](README-es.md)
 
 <p align="center">
-  <h1 align="center">Tech Architecture Skills</h1>
-  <p align="center">Stop re-deciding the same architecture on every project. Fix the stack once, per technology.</p>
+  <h1 align="center">Eskala Arch</h1>
+  <p align="center">Architecture skills for coding agents. Stop re-deciding the same architecture on every project. Fix the stack once, per technology.</p>
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/github/license/elmerjacobo97/tech-architecture-skills">
-  <img alt="Latest Release" src="https://img.shields.io/github/v/release/elmerjacobo97/tech-architecture-skills">
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/elmerjacobo97/tech-architecture-skills?style=social">
+  <img alt="License" src="https://img.shields.io/github/license/elmerjacobo97/eskala-arch">
+  <img alt="Latest Release" src="https://img.shields.io/github/v/release/elmerjacobo97/eskala-arch">
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/elmerjacobo97/eskala-arch?style=social">
   <img alt="Skills" src="https://img.shields.io/badge/skills-4-blue">
 </p>
 
 ## Quick start
 
 ```bash
-npx skills@latest add elmerjacobo97/tech-architecture-skills
+npx skills@latest add elmerjacobo97/eskala-arch
 ```
 
 ## What this is
@@ -43,34 +43,34 @@ Each skill is **feature-based by default**: organize by vertical feature, not by
 
 ## Pairs with spec-driven development
 
-These skills define **how a project is built**; specs define **what gets built**. Used together, the spec's decisions section inherits the stack and the agent implements against both. The spec workflow lives in [spec-flow-skills](https://github.com/elmerjacobo97/spec-flow-skills).
+These skills define **how a project is built**; specs define **what gets built**. Used together, the spec's decisions section inherits the stack and the agent implements against both. The spec workflow lives in [eskala-spec](https://github.com/elmerjacobo97/eskala-spec).
 
 ## Installation
 
 ### Option 1 — skills.sh (recommended, Claude Code and more)
 
 ```bash
-npx skills@latest add elmerjacobo97/tech-architecture-skills
+npx skills@latest add elmerjacobo97/eskala-arch
 ```
 
 Install a single skill:
 
 ```bash
-npx skills@latest add elmerjacobo97/tech-architecture-skills -s next-architecture
+npx skills@latest add elmerjacobo97/eskala-arch -s next-architecture
 ```
 
 Uninstall:
 
 ```bash
-npx skills@latest remove elmerjacobo97/tech-architecture-skills
+npx skills@latest remove elmerjacobo97/eskala-arch
 ```
 
 ### Option 2 — Other agents (Cursor, Codex, Antigravity, opencode)
 
 ```bash
-git clone https://github.com/elmerjacobo97/tech-architecture-skills ~/.tech-architecture-skills
+git clone https://github.com/elmerjacobo97/eskala-arch ~/.eskala-arch
 cd ~/your-project
-~/.tech-architecture-skills/scripts/install-to-agent.sh <agent>
+~/.eskala-arch/scripts/install-to-agent.sh <agent>
 ```
 
 `<agent>` can be `claude`, `cursor`, `codex`, `antigravity`, or `opencode`.
@@ -109,3 +109,5 @@ Candidate stacks: `laravel-architecture` (backend), and whatever you work with n
 ## License
 
 MIT
+
+Produced by [Eskala](https://eskala.dev)

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Purpose
 
-This repo packages **architecture and scaffolding skills** — one per technology stack — for AI coding agents. Each skill fixes the technical base of a project (folder structure, state management, routing, data layer, testing) so the agent stops improvising those decisions on every new feature.
+This repo (**Eskala Arch**) packages **architecture and scaffolding skills** — one per technology stack — for AI coding agents. Each skill fixes the technical base of a project (folder structure, state management, routing, data layer, testing) so the agent stops improvising those decisions on every new feature.
 
 Skills are written in the language that fits the stack's audience; **the `description` field is always English** because that is what the skills.sh index shows.
 
@@ -58,7 +58,7 @@ ruby -ryaml -e 'Dir.glob("skills/**/SKILL.md").each { |f| t=File.read(f); YAML.s
 
 The repo is consumed in two ways:
 
-1. **skills.sh** (`npx skills@latest add elmerjacobo97/tech-architecture-skills`) — auto-discovers public GitHub repos with `skills/**/SKILL.md`. Just push to GitHub.
+1. **skills.sh** (`npx skills@latest add elmerjacobo97/eskala-arch`) — auto-discovers public GitHub repos with `skills/**/SKILL.md`. Just push to GitHub.
 2. **Multi-agent installer** (`scripts/install-to-agent.sh <agent>`) — translates skills for Cursor, Codex, Antigravity, and opencode. Run from the _target_ repo, not this one.
 
 `scripts/link-skills.sh` symlinks every skill into `~/.claude/skills` for local development.
